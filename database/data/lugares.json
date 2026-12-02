@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "titulo": "Suchitoto",
+    "departamento": "Cuscatlán",
+    "categoria": "Pueblo colonial",
+    "descripcion": "Pueblo colonial con calles empedradas, arte local y vistas al lago Suchitlán.",
+    "precios": {
+      "entrada_general": 0,
+      "tour_guiado": 15,
+      "paseo_en_lancha": 10
+    },
+    "horario": "08:00 - 17:00",
+    "como_llegar": "Aproximadamente 1 hora desde San Salvador por la carretera del Litoral.",
+    "actividades": ["Recorrido por el centro histórico", "Galerías de arte", "Paseo en lancha"]
+  },
+  {
+    "id": 2,
+    "titulo": "Joya de Cerén",
+    "departamento": "La Libertad",
+    "categoria": "Sitio arqueológico",
+    "descripcion": "Asentamiento maya preservado, considerado Patrimonio Mundial de la UNESCO.",
+    "precios": {
+      "adulto": 3,
+      "nino": 1,
+      "estudiante": 1.5
+    },
+    "horario": "08:30 - 16:30",
+    "como_llegar": "Cerca de Sitio del Niño, a unos 40 minutos de San Salvador.",
+    "actividades": ["Visita guiada", "Museo de sitio", "Recorrido por las excavaciones"]
+  },
+  {
+    "id": 3,
+    "titulo": "Lago de Coatepeque",
+    "departamento": "Santa Ana",
+    "categoria": "Naturaleza",
+    "descripcion": "Lago cratérico de aguas turquesas rodeado de colinas y restaurantes con vista panorámica.",
+    "precios": {
+      "entrada_general": 0,
+      "lancha_privada": 40,
+      "kayak": 8
+    },
+    "horario": "Todo el día",
+    "como_llegar": "Cerca de Santa Ana, unas 1 hora y 30 minutos desde San Salvador.",
+    "actividades": ["Kayak", "Paseo en lancha", "Gastronomía con vista al lago"]
+  },
+  {
+    "id": 4,
+    "titulo": "Playa El Tunco",
+    "departamento": "La Libertad",
+    "categoria": "Playa",
+    "descripcion": "Playa famosa entre surfistas, con ambiente bohemio y vida nocturna.",
+    "precios": {
+      "entrada_general": 0,
+      "clase_de_surf": 25,
+      "alquiler_de_tabla": 10
+    },
+    "horario": "Todo el día",
+    "como_llegar": "Aproximadamente 1 hora y 15 minutos desde San Salvador.",
+    "actividades": ["Surf", "Clases de surf", "Restaurantes frente al mar"]
+  }
+]
